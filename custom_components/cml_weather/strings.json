@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Weather station",
+        "description": "Choose a CML weather station.",
+        "data": {
+          "station": "Weather station"
+        }
+      }
+    },
+    "error": {
+      "station": "This station is no longer listed."
+    },
+    "abort": {
+      "cannot_connect": "Could not load stations from CML.",
+      "already_configured": "This station is already configured.",
+      "no_stations": "All available stations are configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Polling interval (minutes)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": {
+        "name": "Outdoor temperature"
+      },
+      "temperature_max": {
+        "name": "Daily maximum temperature"
+      },
+      "temperature_min": {
+        "name": "Daily minimum temperature"
+      },
+      "humidity": {
+        "name": "Relative humidity"
+      },
+      "dew_point": {
+        "name": "Dew point"
+      },
+      "pressure": {
+        "name": "Sea-level pressure"
+      },
+      "wind_speed": {
+        "name": "Wind speed"
+      },
+      "wind_gust_max": {
+        "name": "Daily maximum wind gust"
+      },
+      "wind_bearing": {
+        "name": "Wind bearing"
+      },
+      "rain_today": {
+        "name": "Daily rainfall"
+      },
+      "rain_month": {
+        "name": "Monthly rainfall"
+      },
+      "rain_year": {
+        "name": "Annual rainfall"
+      },
+      "rain_rate": {
+        "name": "Rain rate"
+      },
+      "observation": {
+        "name": "Last observation"
+      },
+      "altitude": {
+        "name": "Station altitude"
+      }
+    }
+  }
+}

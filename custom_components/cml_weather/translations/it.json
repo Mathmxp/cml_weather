@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stazione meteo",
+        "description": "Scegli una stazione meteo CML.",
+        "data": {
+          "station": "Stazione meteo"
+        }
+      }
+    },
+    "error": {
+      "station": "Questa stazione non è più in elenco."
+    },
+    "abort": {
+      "cannot_connect": "Impossibile caricare le stazioni CML.",
+      "already_configured": "Questa stazione è già configurata.",
+      "no_stations": "Tutte le stazioni disponibili sono configurate."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Intervallo di aggiornamento (minuti)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": {
+        "name": "Temperatura esterna"
+      },
+      "temperature_max": {
+        "name": "Temperatura massima giornaliera"
+      },
+      "temperature_min": {
+        "name": "Temperatura minima giornaliera"
+      },
+      "humidity": {
+        "name": "Umidità relativa"
+      },
+      "dew_point": {
+        "name": "Punto di rugiada"
+      },
+      "pressure": {
+        "name": "Pressione al livello del mare"
+      },
+      "wind_speed": {
+        "name": "Velocità del vento"
+      },
+      "wind_gust_max": {
+        "name": "Raffica massima giornaliera"
+      },
+      "wind_bearing": {
+        "name": "Direzione del vento"
+      },
+      "rain_today": {
+        "name": "Precipitazioni giornaliere"
+      },
+      "rain_month": {
+        "name": "Precipitazioni mensili"
+      },
+      "rain_year": {
+        "name": "Precipitazioni annuali"
+      },
+      "rain_rate": {
+        "name": "Intensità delle precipitazioni"
+      },
+      "observation": {
+        "name": "Ultima osservazione"
+      },
+      "altitude": {
+        "name": "Altitudine della stazione"
+      }
+    }
+  }
+}

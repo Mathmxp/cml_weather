@@ -1,0 +1,12 @@
+{
+  "domain": "cml_weather",
+  "name": "Centro Meteo Lombardo",
+  "codeowners": ["@Mathmxp"],
+  "config_flow": true,
+  "documentation": "https://github.com/Mathmxp/cml_weather",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Mathmxp/cml_weather/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
